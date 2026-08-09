@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "translations": [
+    {
+      "id": "WEB",
+      "name": "WEB",
+      "fullName": "World English Bible",
+      "language": "en",
+      "year": 2000,
+      "source": "bundled"
+    },
+    {
+      "id": "KJV",
+      "name": "KJV",
+      "fullName": "King James Version",
+      "language": "en",
+      "year": 1611,
+      "source": "bundled"
+    },
+    {
+      "id": "ASV",
+      "name": "ASV",
+      "fullName": "American Standard Version",
+      "language": "en",
+      "year": 1901,
+      "source": "remote",
+      "fileSize": 6291456,
+      "checksum": "PLACEHOLDER",
+      "downloadUrl": "https://cdn.sinag.app/db/asv-1.db"
+    },
+    {
+      "id": "YLT",
+      "name": "YLT",
+      "fullName": "Young's Literal Translation",
+      "language": "en",
+      "year": 1862,
+      "source": "remote",
+      "fileSize": 6291456,
+      "checksum": "PLACEHOLDER",
+      "downloadUrl": "https://cdn.sinag.app/db/ylt-1.db"
+    },
+    {
+      "id": "DBT",
+      "name": "DBT",
+      "fullName": "Darby Bible Translation",
+      "language": "en",
+      "year": 1890,
+      "source": "remote",
+      "fileSize": 6291456,
+      "checksum": "PLACEHOLDER",
+      "downloadUrl": "https://cdn.sinag.app/db/dbt-1.db"
+    },
+    {
+      "id": "BBE",
+      "name": "BBE",
+      "fullName": "Bible in Basic English",
+      "language": "en",
+      "year": 1965,
+      "source": "remote",
+      "fileSize": 5242880,
+      "checksum": "PLACEHOLDER",
+      "downloadUrl": "https://cdn.sinag.app/db/bbe-1.db"
+    }
+  ]
+}

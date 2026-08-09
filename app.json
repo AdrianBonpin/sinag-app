@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "sinag-bible-app",
+    "name": "sinag",
     "slug": "sinag-bible-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -9,7 +9,12 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.adrianbonpin.sinag",
+      "icon": "./assets/sinag.icon",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -19,30 +24,70 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.adrianbonpin.sinag"
     },
     "web": {
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
+    "fonts": {
+      "Ovo": "./assets/fonts/Ovo-Regular.ttf",
+      "Cabin": "./assets/fonts/Cabin-VariableFont_wdth,wght.ttf",
+      "Cabin-Italic": "./assets/fonts/Cabin-Italic-VariableFont_wdth,wght.ttf"
+    },
     "plugins": [
       "expo-router",
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/Ovo-Regular.ttf",
+            "./assets/fonts/Cabin-VariableFont_wdth,wght.ttf",
+            "./assets/fonts/Cabin-Italic-VariableFont_wdth,wght.ttf"
+          ]
+        }
+      ],
       [
         "expo-splash-screen",
         {
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#FBFBF6",
           "dark": {
-            "backgroundColor": "#000000"
+            "backgroundColor": "#0F0F0B"
           }
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          }
+        }
+      ],
+      [
+        "llama.rn",
+        {
+          "enableEntitlements": true,
+          "entitlementsProfile": "production",
+          "forceCxx20": true,
+          "enableOpenCLAndHexagon": true
         }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "31d2bb03-ef5e-4718-b3d5-d67b25c2ab91"
+      }
+    },
+    "owner": "adrianbonpin"
   }
 }

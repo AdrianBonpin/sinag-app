@@ -1,0 +1,126 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+/* ═══════════════════════════════════════════════════════════════
+   Sinag — Global CSS Theme Tokens
+   Tailwind CSS v4 + NativeWind v5
+   ═══════════════════════════════════════════════════════════════ */
+
+@theme {
+    /* ─── Font Families ─────────────────────────────────────────── */
+    --font-serif: "Ovo", Georgia, serif;
+    --font-sans: "Cabin", system-ui, sans-serif;
+    --font-sans-italic: "Cabin-Italic", system-ui, sans-serif;
+    --font-mono: SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* ─── Spacing Scale (8px base) ──────────────────────────────── */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+
+    /* ─── Font Sizes ────────────────────────────────────────────── */
+    --font-size-xs: 12px;
+    --font-size-sm: 14px;
+    --font-size-base: 16px;
+    --font-size-md: 18px;
+    --font-size-lg: 20px;
+    --font-size-xl: 24px;
+    --font-size-2xl: 32px;
+    --font-size-3xl: 40px;
+
+    /* ─── Line Heights ──────────────────────────────────────────── */
+    --line-height-tight: 1.3;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.6;
+    --line-height-scripture: 1.7;
+    --line-height-loose: 1.8;
+
+    /* ─── Border Radius ─────────────────────────────────────────── */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-2xl: 24px;
+    --radius-full: 9999px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Color Scheme: Light (default)
+   ═══════════════════════════════════════════════════════════════ */
+@theme {
+    --color-bg: #fbfbf6;
+    --color-surface: #ffffff;
+    --color-primary: #ffde63;
+    --color-secondary: #baf082;
+    --color-accent: #799eff;
+    --color-text-primary: #171409;
+    --color-text-secondary: #6b6548;
+    --color-border: #e8e6d8;
+    --color-highlight: #fff8d4;
+    --color-tint: #ffde63;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Color Scheme: Dark
+   ── Uses standard CSS media query (NOT @theme dark) because
+      Tailwind v4 merges @theme dark blocks into :root,
+      overriding light values unconditionally.
+   ── react-native-css supports prefers-color-scheme natively.
+   ═══════════════════════════════════════════════════════════════ */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-bg: #0f0f0b;
+        --color-surface: #1a1a14;
+        --color-primary: #d4a017;
+        --color-secondary: #6a9e2e;
+        --color-accent: #5b8def;
+        --color-text-primary: #f6f4e9;
+        --color-text-secondary: #a8a28e;
+        --color-border: #2a2a22;
+        --color-highlight: #332c14;
+        --color-tint: #d4a017;
+    }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Glass Surface Tokens
+   ═══════════════════════════════════════════════════════════════ */
+@theme {
+    --glass-bg: rgba(251, 251, 246, 0.72);
+    --glass-bg-dark: rgba(251, 251, 246, 0.6);
+    --glass-border-top: rgba(255, 255, 255, 0.4);
+    --glass-border-bottom: rgba(0, 0, 0, 0.04);
+    --glass-blur: 24px;
+    --glass-blur-heavy: 40px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Color Scheme: Sepia (manual toggle)
+   ═══════════════════════════════════════════════════════════════ */
+[data-theme="sepia"] {
+    --color-bg: #f5f0dc;
+    --color-surface: #faf5e6;
+    --color-primary: #c4a028;
+    --color-secondary: #8ab84e;
+    --color-accent: #5a7fd4;
+    --color-text-primary: #2a2210;
+    --color-text-secondary: #7a7058;
+    --color-border: #e0d8c0;
+    --color-highlight: #f0e8c8;
+    --color-tint: #c4a028;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --glass-bg: rgba(26, 26, 20, 0.72);
+        --glass-bg-dark: rgba(26, 26, 20, 0.6);
+        --glass-border-top: rgba(255, 255, 255, 0.08);
+        --glass-border-bottom: rgba(0, 0, 0, 0.2);
+    }
+}
